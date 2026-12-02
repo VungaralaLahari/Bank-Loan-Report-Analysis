@@ -1,6 +1,6 @@
 # Bank Loan Report Analysis
 
-**An end-to-end SQL + Tableau project on 38,576 consumer loans worth $435.8M — measuring portfolio growth, good vs bad lending, and where the losses actually come from.**
+**An end-to-end SQL + Tableau project on 38,576 consumer loans worth $435.8M - measuring portfolio growth, good vs bad lending, and where the losses actually come from.**
 
 <p align="left">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-MySQL%208-4479A1?style=flat-square&logo=mysql&logoColor=white">
@@ -295,13 +295,9 @@ bank_loan_report_analysis/
 ├── Bank_Loan_Report_Summary.png     dashboard capture
 ├── Bank_Loan_Report_OverView.png    dashboard capture
 ├── Bank_Loan_Report_Details.png     dashboard capture
-├── learn_project.docx               56-page learning guide (SQL, Tableau, 75 interview Qs)
 ├── insights.md                      findings, recommendations, business decisions
-├── README.md                        this file
-└── scripts/                         generator for learn_project.docx
-    ├── build_docx.py
-    ├── helpers.py
-    ├── part1.py · part2.py · part3.py
+|__ README.md                        this file
+
 ```
 
 ---
@@ -373,7 +369,6 @@ python build_docx.py
 
 | File | What it contains |
 |---|---|
-| [`learn_project.docx`](learn_project.docx) | 56-page guide: business context, dataset dictionary, SQL from zero, Tableau from zero, dashboard rebuild, 12 insights, 8 decisions, **75 interview questions**, glossary |
 | [`insights.md`](insights.md) | Findings, recommendations, decision table, KPI watch-list |
 | [`SQL.sql`](SQL.sql) | The analysis itself |
 
@@ -381,7 +376,6 @@ python build_docx.py
 
 ## Author
 
-**Lahari** — Data Analytics Portfolio Project
-*Tools: MySQL · Tableau · Excel · Python (documentation)*
+**Lahari** 
+*Tools: MySQL · Tableau · Python *
 
-If you found this useful, a ⭐ on the repo is appreciated.
