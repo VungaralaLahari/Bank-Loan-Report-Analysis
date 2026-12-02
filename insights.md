@@ -378,6 +378,3 @@ Larger tickets default more — which reinforces the concern that average loan s
 | MTD | Latest month present in the data (December 2021) |
 | PMTD | The month before MTD (November 2021) |
 
----
-
-*Companion documents: [`README.md`](README.md) for the project overview, [`learn_project.docx`](learn_project.docx) for the full 56-page learning guide including SQL and Tableau tutorials and 75 interview questions.*
